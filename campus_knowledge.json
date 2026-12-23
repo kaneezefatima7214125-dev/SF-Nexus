@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "SF Nexus – UET KSK knowledge base",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source_policy": "Official material is verified as a snapshot; field observations reflect the author’s December 2026 visit and are not official policy. Do not present source dates in every answer. Verify schedules, fares, service availability, access and admissions before relying on them. The earlier v2.0 anonymized review collection has been retained as curated supplementary entries; newer observations and official sources take priority for local facts.",
   "sources": {
     "campus": {
@@ -135,10 +135,6 @@
     "basic": {
       "label": "Basic Sciences & Humanities",
       "url": "https://bshksk.uet.edu.pk/"
-    },
-    "papers": {
-      "label": "CSE past papers – shared student collection",
-      "url": "https://drive.google.com/drive/folders/1e_XXK8UDjlJV4OZeSX1NieV4H48uApIV"
     },
     "contributors": {
       "label": "Original resource contributors",
@@ -660,16 +656,27 @@
         "tutor",
         "cr",
         "gr",
-        "office hours"
+        "office hours",
+        "hod office",
+        "head of department office",
+        "hod room",
+        "hod kahan",
+        "hod ka office",
+        "hod ka room"
       ],
       "evidence": "student observation + official references",
-      "content": "Faculty and staff offices are in CERAD; room signs and posted office hours can help locate teachers. The walkthrough recorded names such as Dr Muhammad Umar Qasim, Zakia Habib, Maryam Maqsood, Usman Ghani, Maham Kashif, Namra Sheikh, Sehrish Ghouri, Mujtaba Kamal Pasha and Shahid Iqbal. Spellings, roles and availability must be checked against the department directory. A student identified Dr Rizwan Khan as a local in-charge/director-office contact; this does not make him Vice Chancellor. For routine concerns, first contact CR/GR (class/group representative), then your tutor or subject teacher, followed by the relevant department or administrative office. Urgent issues should use the appropriate office immediately. Do not publish personal phone numbers or speculate about staff availability.",
+      "content": "Faculty and staff offices are in CERAD; room signs and posted office hours can help locate teachers. The walkthrough recorded names such as Dr Muhammad Umar Qasim, Zakia Habib, Maryam Maqsood, Usman Ghani, Maham Kashif, Namra Sheikh, Sehrish Ghouri, Mujtaba Kamal Pasha and Shahid Iqbal. Spellings, roles and availability must be checked against the department directory. A student mentioned Dr Rizwan Khan as a local in-charge contact; confirm his current position from the department directory. For routine concerns, first contact CR/GR (class/group representative), then your tutor or subject teacher, followed by the relevant department or administrative office. Urgent issues should use the appropriate office immediately. Do not publish personal phone numbers or speculate about staff availability. A December 2026 correction from the student founder identifies the office below the left-hand stairs near the main entrance as the HOD (Head of Department) office, not the VC office. Students describe the HOD and staff as cooperative and supportive. Confirm office labels and the appropriate contact before visiting.",
       "source_ids": [
         "field",
         "ai_prospectus",
         "admin"
       ],
-      "photo_ids": []
+      "photo_ids": [],
+      "offline": {
+        "en": "The office below the left-hand stairs near the CERAD entrance was identified by students as the HOD office, not the VC office. Ask your CR/GR or tutor for the appropriate contact and office hours.",
+        "roman": "CERAD ke entrance par left-side stairs ke neeche HOD office hai, VC office nahi. CR/GR ya tutor se pehle contact aur office hours confirm kar lena.",
+        "urdu": "CERAD کے داخلی راستے کے قریب بائیں سیڑھیوں کے نیچے HOD کا دفتر بتایا گیا ہے، VC کا نہیں۔ دفتر کے اوقات پہلے معلوم کر لیں۔"
+      }
     },
     {
       "id": "building",
@@ -1287,34 +1294,9 @@
         "medical background"
       ],
       "evidence": "student study advice",
-      "content": "Stay current with weekly lectures and assignments; ask teachers for course outlines, marking expectations, quiz format and exam scope. Practise mathematics and programming repeatedly, use actual past papers for practice, and ask for help early. Students from pre-medical backgrounds may need extra algebra, calculus and programming practice; this is learnable, not a disadvantage that defines your ability. For presentations, prepare concise speaking points and rehearse. Course topics and grading policies depend on the semester and teacher, so consult current course outlines. Do not invent official marking schemes or blame named teachers.",
+      "content": "Make complete lecture notes from day one, revise regularly, clarify concepts before attempting exam-style exercises, and practise timed unseen questions. Ask the current instructor for the syllabus, sample quizzes and approved practice material. Do not assume repeated questions or fixed marks. Pre-medical students may need additional algebra and programming practice; all backgrounds can improve with steady work. The academic knowledge entries contain more specific subject guidance.",
       "source_ids": [
         "field"
-      ],
-      "photo_ids": []
-    },
-    {
-      "id": "papers",
-      "title": "CSE past papers collection",
-      "category": "Study resources",
-      "aliases": [
-        "past paper",
-        "past papers",
-        "previous paper",
-        "old papers",
-        "previous year paper",
-        "past exams",
-        "question paper",
-        "paper link",
-        "papers download",
-        "semester papers",
-        "پرانے پیپر"
-      ],
-      "evidence": "student shared resource",
-      "content": "Students can browse the shared CSE past-paper folder. The collection is maintained by original resource contributors, not SF Nexus or UET. The files themselves have not been indexed or checked for completeness or permissions. Do not claim a particular course, year or semester is definitely in the folder unless verified. For notes, books and course outlines, currently ask the instructor or class group; future uploaded materials can be added separately.",
-      "source_ids": [
-        "papers",
-        "contributors"
       ],
       "photo_ids": []
     },
@@ -1337,7 +1319,7 @@
         "student experiences"
       ],
       "evidence": "project information",
-      "content": "SF Nexus is an independent student-led assistant developed by Seerat Fatima for UET KSK students, not UET’s official chatbot. It uses a Gemini model through an API, with a curated local knowledge base built from official websites and first-hand student walkthroughs. It is not a newly trained model and does not live-browse the internet. It can offer general academic explanations, campus orientation, study-resource links and practical advice. It should distinguish verified facts from student observations and current unknowns, protecting private or sensitive data. Student/senior responses can later be reviewed and added.",
+      "content": "SF Nexus is an independent student-led assistant developed by Seerat Fatima for UET KSK students, not UET’s official chatbot. It uses a Gemini model through an API, with a curated local knowledge base built from official websites and first-hand student walkthroughs. It is not a newly trained model and does not live-browse the internet. It can offer general academic explanations, campus orientation, study-resource links and practical advice. It should distinguish verified facts from student observations and current unknowns, protecting private or sensitive data. Student/senior responses can later be reviewed and added. Version 2.2 adds first-semester academic guidance and a 64-item resource catalogue; the catalogue lists collected files and topics, not full-text retrieval or download permissions.",
       "source_ids": [],
       "photo_ids": []
     },
@@ -1579,7 +1561,7 @@
         "mids"
       ],
       "evidence": "anonymized student experience / practical advice, not official policy",
-      "content": "Founder reports her Islamiyat assessment included details said in lecture, such as a female narrator's age, titles/laqab and who was called Ghaseel-e-Sahaba; students who noted and answered lecturer's details reportedly received better marks. Two books were recommended but titles were not supplied; reading those alone reportedly did not cover all grading expectations. Record important names, dates, titles, examples, references and lecturer wording accurately; use recommended books plus notes and clarify expectations. Do not claim these examples will repeat or invent religious answers.",
+      "content": "Founder reports her Islamiyat assessment included details said in lecture, such as a female narrator's age, titles/laqab and who was called Ghaseel-e-Sahaba; students who noted and answered lecturer's details reportedly received better marks. Two books were recommended but titles were not supplied; reading those alone reportedly did not cover all grading expectations. Record important names, dates, titles, examples, references and lecturer wording accurately; use recommended books plus notes and clarify expectations. Do not claim these examples will repeat or invent religious answers. The student has now supplied Sharh Arbaeen Nawawi as a study book. Take accurate notes and only record a lecture if the instructor permits it.",
       "source_ids": [
         "student_reviews"
       ],

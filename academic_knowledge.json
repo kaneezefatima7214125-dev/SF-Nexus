@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-23",
+  "scope": "UET KSK AI first semester, Fall 2026 student-reported guidance",
+  "entries": [
+    {
+      "id": "academic_strategy",
+      "title": "How to prepare for university exams and quizzes",
+      "aliases": [
+        "exam preparation",
+        "paper preparation",
+        "paper pattern",
+        "mids preparation",
+        "midterm preparation",
+        "finals preparation",
+        "quiz preparation",
+        "study routine",
+        "notes from day one",
+        "exam style",
+        "paper style",
+        "tayari",
+        "tayyari",
+        "parhai",
+        "parhna",
+        "exam",
+        "mids",
+        "finals",
+        "quiz",
+        "first semester subjects"
+      ],
+      "content": "FIRST STEP: From day one, keep a separate set of dated notes for each subject. Write definitions, examples, lecture explanations, small details, doubts and tasks; catch up promptly if absent. Review the same day and weekly. Understand every lecture before memorizing or attempting exam-style questions. Use the teacher's current outline and assessment instructions. SECOND STEP: Study authorized sample quizzes, previous papers or teacher-provided examples only to understand question style and difficulty, not to predict an exact paper. If no sample is available, ask the instructor or CR for guidance. Once concepts are clear, ask AI to create new practice questions based on the current syllabus and allowed examples; solve them independently and check explanations. Practice timed written solutions, not just reading slides. University workload requires consistent effort, not last-night cramming. Ask classmates, tutors and teachers respectfully; difficulty is not evidence of inability. First-semester subjects reported by this AI cohort include Programming Fundamentals (C++ theory/lab), AICT theory/lab, Discrete Mathematics, Calculus, Functional English, Islamiyat and Basic Mathematics where applicable. Do not assume the same curriculum for other programmes, backgrounds or future cohorts. Basic Math resources were intentionally not supplied.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "Start with complete lecture notes and clear concepts. Review weekly, then practise authorized sample questions and timed, unseen questions. Ask your teacher to confirm the current paper pattern. Do not rely on predicted questions.",
+        "roman": "First day se har subject ke notes banao aur concepts clear karo. Class ke examples khud solve karo; phir teacher ke approved samples se paper style samjho aur timed practice karo. AI se naye practice questions banwa sakte ho, lekin answers khud attempt karo.",
+        "urdu": "پہلے دن سے نوٹس بنائیں اور بنیادی تصورات سمجھیں۔ پھر استاد کے منظور شدہ نمونوں سے سوالات کا انداز سمجھیں اور وقت مقرر کرکے مشق کریں۔"
+      }
+    },
+    {
+      "id": "academic_fe",
+      "title": "Functional English (FE): class, listening, exams and presentations",
+      "aliases": [
+        "functional english",
+        "fe",
+        "english mid",
+        "english paper",
+        "english quiz",
+        "english grammar",
+        "phrasal verbs",
+        "idioms",
+        "listening comprehension",
+        "english presentation",
+        "english chart",
+        "communication skills",
+        "accent",
+        "sir habib",
+        "english notes"
+      ],
+      "content": "Functional English is about effective communication, listening, speaking and writing, not reciting a story. The Fall 2026 students describe PDFs, short recordings and exercises supplied in or shortly before class. Read the lesson and notice vocabulary and grammar in context; listen to the audio, answer the associated questions independently, then use AI or classmates to explain misunderstandings. In class stay active, listen carefully, and respond in English with clear, confident language. Intelligibility matters more than imitating an accent. Background alone does not determine proficiency. The cohort reported a 30-mark midterm with grammar-based tasks, potentially including phrasal verbs, idioms, sentence construction and writing; confirm current marking and scope rather than treating these as guaranteed. Give attention to tenses, grammar and usage in the teacher's PDFs, rather than memorizing only stories. After mids, reported assignments included individual and group presentations. Give each group member a clear section; where the instructor wants charts, use large bold readable lettering, sufficient spacing, key points and examples, not walls of text. Everyone should prepare and understand their own material. Rehearse out loud, keep speaking points as prompts, make eye contact and engage the audience with relevant examples or respectful humor; never single out or embarrass a classmate. A chart can cue you if you forget a point. Ask for the rubric and timing. Materials collected: listening tracks T1.1–T1.8 and corresponding lesson/exercise files, grammar, Talking Tenses, Enough Is Enough, In So Many Words, What Makes Us Human. Audio tracks and exercise PDFs are catalogued but not transcribed or available for public download.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "Functional English: practise listening and answer the worksheets yourself; focus on grammar in context, vocabulary, clear speaking and writing. For presentations, rehearse your part and make charts readable. The reported midterm was 30 marks, but confirm the current assessment with your instructor.",
+        "roman": "FE mein sirf lesson ki story yaad na karo. PDF parho, audio suno aur questions khud solve karo. Grammar, phrasal verbs, idioms, sentence making aur English speaking par focus rakho. Presentation ke liye bold readable chart aur rehearsal karo. Mids ka 30 marks wala pattern is batch ka experience hai, current teacher se confirm karna.",
+        "urdu": "Functional English میں سننے، بولنے، لکھنے اور گرامر کی مشق کریں۔ آڈیو کے سوالات خود حل کریں اور پریزنٹیشن کی تیاری پہلے سے کریں۔ پرچے کا موجودہ انداز استاد سے معلوم کریں۔"
+      }
+    },
+    {
+      "id": "academic_pf",
+      "title": "Programming Fundamentals (PF): C++ theory and lab",
+      "aliases": [
+        "programming fundamentals",
+        "programming fundamental",
+        "pf",
+        "pf theory",
+        "pf lab",
+        "c++",
+        "c plus plus",
+        "dev c++",
+        "dev cpp",
+        "vs code",
+        "cpp",
+        "compiler",
+        "break continue",
+        "break and continue",
+        "recursion",
+        "array",
+        "loops",
+        "function practice",
+        "code practice",
+        "coding"
+      ],
+      "content": "Fall 2026 PF uses C++ as the main programming language, while Python is taught in AICT lab and becomes useful later. Begin step by step: what programs/compilers do, basic C++ structure and main, input/output using cin/cout, variables and data types, arithmetic and comparison operators, if/else and switch as covered; then for/while/do-while, nested loops, break/continue, functions (prototype, definition, call, parameters and return), arrays and recursion as introduced. The uploaded slides include weeks 1–5 and weeks 8–10, so do not call all files the official midterm scope. Students report PF theory questions follow lecture material fairly closely and may ask loop tracing, definitions, output, break vs continue or short code; practice writing code on paper as well as running it. PF lab requires actual coding, debugging and explanation. Use the instructor-supported Dev-C++ environment or an online compiler for permitted practice; VS Code is an editor, and C++ needs a configured compiler. VS Code is useful later for Python, too. For pre-medical or new programmers, learn variables and logic before jumping into complex tasks. Type, run, trace and modify examples yourself; write small programs daily. Use AI for explanations, debugging and new practice variants, not blind copying. Complete assigned lab tasks and confirm current tools, scope and actual exam format.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "PF in this cohort uses C++. Learn basics, conditions, loops, functions and then arrays/recursion as taught. Type and run programs, trace outputs, debug, and practise writing code on paper. Dev-C++ is the reported lab tool; VS Code needs a C++ compiler configured.",
+        "roman": "PF mein pehle semester C++ report hui hai. Variables, input/output, if-else, loops aur functions step by step karo, phir arrays aur recursion. Code khud likho, run karo, output trace karo aur paper par bhi practice karo. Dev-C++ teacher ka tool ho sakta hai; VS Code ke liye compiler setup chahiye.",
+        "urdu": "PF میں C++ کی بنیادیں، شرائط، loops اور functions مرحلہ وار سیکھیں۔ کوڈ خود لکھیں، چلائیں، غلطیاں درست کریں اور کاغذ پر بھی مشق کریں۔"
+      }
+    },
+    {
+      "id": "academic_dm",
+      "title": "Discrete Mathematics (DM): proofs and exam practice",
+      "aliases": [
+        "discrete mathematics",
+        "discrete math",
+        "dm",
+        "propositional logic",
+        "logic",
+        "truth table",
+        "quantifier",
+        "set theory",
+        "sets",
+        "set identities",
+        "relations",
+        "functions",
+        "sequence",
+        "series",
+        "theorem proof",
+        "dm mid",
+        "dm paper",
+        "dm slides",
+        "proof",
+        "prove"
+      ],
+      "content": "DM introduces precise reasoning. The collected material covers propositions and logical connectives, truth tables, equivalence laws, quantifiers and their negation, sets and set identities, relations and their types, functions and composition, sequences and series. The student experience is that clear classroom instruction and reading the slides were not always enough for harder midterm applications. Some questions required proving results/theorems or applying them in unfamiliar forms. Do not state this as a universal exam pattern. Learn each definition and why the rule works; reconstruct proofs without looking, practise alternate versions, and check with a classmate or tutor. Examples of independent practice: prove a logical equivalence by a truth table and by laws; negate quantified statements; prove a set identity via element membership; classify a relation; determine injectivity/surjectivity from a mapping. These are original practice ideas, not copied papers. Students with limited math background may need extra foundations but can catch up. Use authorized samples to gauge difficulty and seek explanations from the instructor, classmates or AI. Start well before the exam.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "DM slides teach the foundations; practise harder unseen applications and proofs too. Learn logic, quantifiers, sets, relations, functions and the given definitions. Rebuild each proof yourself and practise several variations before mids.",
+        "roman": "DM mein sirf slides read karna kaafi nahi. Logic, quantifiers, sets, relations aur functions ke rules samajh kar proofs khud likho. Class ke examples se thore advanced unseen questions bhi solve karo. Paper ka exact pattern teacher se confirm karo.",
+        "urdu": "DM میں صرف slides پڑھنا کافی نہیں۔ منطق، sets، relations اور functions کے اصول سمجھیں، proofs خود لکھیں اور نئے سوالات حل کریں۔"
+      }
+    },
+    {
+      "id": "academic_calculus",
+      "title": "Calculus: preparation and mathematics foundations",
+      "aliases": [
+        "calculus",
+        "derivative",
+        "derivatives",
+        "differentiation",
+        "limits",
+        "continuity",
+        "integration",
+        "integrals",
+        "thomas finney",
+        "calculus book",
+        "pre medical calculus",
+        "calculus paper",
+        "calculus mid",
+        "math practice"
+      ],
+      "content": "Students with pre-medical backgrounds reported that calculus can feel unfamiliar. Revisit algebra, fractions, factoring, exponents, functions and graphs before the current calculus topics. Learn the idea behind each rule; work through the teacher's examples, then solve increasingly varied exercises without looking at a solution. Depending on the current outline, common calculus topics include limits, continuity, differentiation, applications and integration; the exact covered chapters were not provided. Use a textbook such as Thomas and Finney's Calculus and Analytical Geometry (collected privately) for matching exercises; check the assigned edition and chapter range. If a lecture is unclear, use a suitable tutorial or AI explanation, then practise yourself. Keep an error notebook, do a few problems each day and seek assistance early. The full textbook is not distributed or indexed in the public app.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "For calculus, strengthen algebra and functions first. Learn the rule, solve class examples, then work on new exercises every day. Use Thomas and Finney for matching practice and check the teacher’s current syllabus.",
+        "roman": "Calculus ke liye pehle algebra aur functions strong karo. Topic samajh kar examples solve karo, phir daily khud exercise lagao. Thomas aur Finney ki book se relevant practice karo; chapters teacher se confirm karna.",
+        "urdu": "Calculus کے لیے پہلے الجبرا اور functions مضبوط کریں۔ ہر موضوع سمجھ کر مثالیں اور نئی مشقیں حل کریں؛ موجودہ نصاب استاد سے معلوم کریں۔"
+      }
+    },
+    {
+      "id": "academic_islamiyat",
+      "title": "Islamiyat: accurate lecture notes, Hadith and attendance",
+      "aliases": [
+        "islamiyat",
+        "islamiat",
+        "islamic studies",
+        "hadith",
+        "hadees",
+        "islamiyat paper",
+        "islamiyat notes",
+        "islamiyat attendance",
+        "arbaeen",
+        "nawawi",
+        "laqab"
+      ],
+      "content": "The founder reports a lecturer who expected answers grounded in the lecture and assigned material, including details students might overlook (names, titles/laqab, ages, dates, examples and references). Write accurate notes as the lecture happens and organize them by topic. If allowed by the lecturer and institution, record the lecture for personal review; do not secretly record or post audio. Use the assigned Hadith readings, including the supplied Sharh Arbaeen Nawawi, and clarify whether other sources are allowed. Do not invent Hadith references or claim every teacher requires verbatim answers. In the reported class, attendance was described as contributing up to ten marks, with lower attendance potentially losing marks; verify the current official rubric and attendance policy. Learn meaning as well as key wording; for details use teacher-approved notes and texts, not guessed AI output.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "For Islamiyat, keep accurate lecture notes including names, titles, dates and assigned Hadith. The reported instructor emphasized lecture material. Record only with permission. The reported attendance component was up to 10 marks; confirm the current rubric.",
+        "roman": "Islamiyat mein lecture ke important lafz, naam, laqab, dates aur references likho. Assigned Hadith aur Sharh Arbaeen Nawawi se teacher ke mutabiq tayyari karo. Recording sirf permission se. Is batch mein attendance ke 10 marks report huay, current rule confirm karna.",
+        "urdu": "اسلامیات میں لیکچر کے اہم نام، القابات، تاریخیں اور حوالہ جات لکھیں۔ مقررہ احادیث پڑھیں۔ ریکارڈنگ صرف اجازت سے کریں اور حاضری کے نمبر استاد سے تصدیق کریں۔"
+      }
+    },
+    {
+      "id": "academic_aict_theory",
+      "title": "AICT theory: lecture slides and basic computing",
+      "aliases": [
+        "aict theory",
+        "aicte theory",
+        "aict paper",
+        "aict quiz",
+        "ict theory",
+        "computer architecture",
+        "von neumann",
+        "memory organization",
+        "operating system",
+        "computer networks",
+        "software engineering",
+        "database",
+        "aict",
+        "aicte"
+      ],
+      "content": "The Fall 2026 AICT theory files include introductory computing lectures, computer architecture (Von Neumann model, CPU/control unit), memory organization, assembly and high-level languages, device communication, operating systems and utilities, processes and time sharing, networks, software engineering and databases. A C++ reference book was also in the shared theory set; rely on the instructor's actual outline rather than assuming it is AICT exam material. Students found basic concepts manageable when they studied the supplied slides thoroughly. Make definitions, distinctions, small diagrams and self-test questions for each lecture; explain them in your own words. Do not skip a topic just because it looks simple. The reported theory assessment generally followed taught concepts; verify the current paper scope and marks.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "AICT theory: learn the supplied lecture concepts, especially definitions and distinctions in hardware, architecture, memory, operating systems, networks, software and databases. Revise all assigned slides and self-test before quizzes.",
+        "roman": "AICT theory mein teacher ki slides poori karo. Hardware/software, architecture, memory, OS, networks aur databases ke concepts aur differences samjho. Har topic ka short note aur self-test banao; easy lagne wali cheez bhi skip na karo.",
+        "urdu": "AICT theory میں استاد کی slides مکمل پڑھیں۔ کمپیوٹر architecture، memory، operating systems، networks اور databases کے بنیادی تصورات سمجھیں۔"
+      }
+    },
+    {
+      "id": "academic_aict_lab",
+      "title": "AICT Lab: Office tools, Scratch, HTML, CSS and Python",
+      "aliases": [
+        "aict lab",
+        "aicte lab",
+        "ict lab",
+        "lab manual",
+        "ms word",
+        "word",
+        "excel",
+        "powerpoint",
+        "scratch",
+        "html",
+        "css",
+        "python",
+        "google classroom",
+        "lab assignment",
+        "lab tasks",
+        "aict lab quiz",
+        "lab marks"
+      ],
+      "content": "AICT lab is practical. In the reported cohort early tasks included MS Word pamphlets/forms/posters and a formatted lab manual; students also used Excel and PowerPoint. The collected manuals cover Scratch sprites/blocks, HTML tags and page structure, links, images, lists, tables/forms; CSS selectors, styles, colors, typography, box model, and Python syntax, variables, data types, operators and input/output. Practise each actual assigned task rather than only reading. Students reported a quiz that included Excel and that skipping assigned slides was costly; this is a learning example, not a guaranteed question. Use a laptop if available because computer availability can vary. Follow the teacher's live demonstrations, actively show your progress when asked, and do not spend lab time distracted. Ask an instructor, lab assistant or classmates respectfully if stuck; use AI to explain concepts and errors only when permitted, not to submit someone else's work. Finish the assignment in the lab where feasible, otherwise finish it early in the week rather than leaving it to the last weekend; follow the current Google Classroom notifications and deadlines. The founder reports some lab marks reflected completed work/participation. Confirm assessment and weekly schedule with the current instructor; do not assume Fridays are always off.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "AICT lab: actively perform the tasks in Word, Excel, PowerPoint, Scratch, HTML, CSS and Python as assigned. Bring your own laptop if possible, complete the task early and follow Google Classroom deadlines. Ask for help and practise independently.",
+        "roman": "AICT lab mein khaali na baitho: MS Word, Excel, PowerPoint, Scratch, HTML, CSS aur Python ke assigned tasks khud karo. Laptop ho to saath lao. Assignment lab mein ya week ke start mein complete karo aur Google Classroom par deadline check karo.",
+        "urdu": "AICT lab میں عملی tasks خود کریں۔ ممکن ہو تو laptop ساتھ لائیں، assignment جلد مکمل کریں اور Google Classroom پر ہدایات دیکھیں۔"
+      }
+    },
+    {
+      "id": "academic_teacher",
+      "title": "Respectful academic communication and support",
+      "aliases": [
+        "teacher communication",
+        "teacher support",
+        "teacher marks",
+        "teachers behaviour",
+        "talk to teacher",
+        "staff support",
+        "hod support",
+        "grading concern",
+        "teacher se baat",
+        "teacher se poochna"
+      ],
+      "content": "Students should treat teachers and staff professionally and respectfully, ask clear questions, seek feedback, and clarify rubrics rather than accusing individuals. Try the subject teacher/tutor and CR/GR for routine matters, then the appropriate department office if unresolved. The founder reports cooperative teachers, staff and HOD. A mistake is an opportunity to learn; do not imply favoritism or threaten that grades are affected by personal behavior. For formal decisions use the actual official policy and appeal process.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "Ask teachers respectfully for clarification and feedback. If a concern remains, contact your tutor or CR/GR and then the relevant department office. Confirm formal grading rules rather than relying on rumors.",
+        "roman": "Teacher aur staff se respectful tareeqe se baat karo. Jo samajh na aaye politely pooch lo. Zaroorat ho to CR/GR ya tutor aur phir relevant department office se guidance lo.",
+        "urdu": "اساتذہ سے احترام سے سوال کریں، feedback لیں اور ضرورت پر tutor یا متعلقہ دفتر سے رابطہ کریں۔"
+      }
+    },
+    {
+      "id": "academic_preparation_night",
+      "title": "Last-minute presentation preparation",
+      "aliases": [
+        "sleepy presentation",
+        "tired presentation",
+        "presentation tomorrow",
+        "presentation kal",
+        "kal presentation",
+        "mera presentation",
+        "meri presentation",
+        "neend",
+        "sleep before presentation",
+        "presentation ki tayari"
+      ],
+      "content": "If a student is tired and has a presentation tomorrow, give a practical, manageable plan rather than a general exam guide: choose 3–4 key points, prepare a short opening and ending, rehearse once or twice aloud, set an alarm, get adequate sleep, and review key points in the morning. Do not recommend staying up all night or taking stimulants. If asking about a specific English presentation, combine with the Functional English guidance.",
+      "evidence": "Fall 2026 student reports and practical learning guidance; not official exam policy",
+      "source_ids": [],
+      "offline": {
+        "en": "Keep tonight simple: pick 3 key points, practise your opening and ending aloud once or twice, then get some sleep. Set an alarm for a quick review in the morning. You do not need to memorize every word.",
+        "roman": "Abhi bas 3–4 main points likho, opening aur ending ek do baar bol kar practice karo, alarm lagao aur so jao. Subah short revision kar lena. Har word ratta lagana zaroori nahi.",
+        "urdu": "ابھی تین اہم نکات لکھیں، آغاز اور اختتام کی ایک دو مرتبہ مشق کریں، الارم لگا کر آرام کریں۔ صبح مختصر دہرائی کر لیں۔"
+      }
+    }
+  ],
+  "resource_catalog": [
+    {
+      "subject": "Discrete Mathematics",
+      "count": 9,
+      "topics": "Logic, quantifiers, sets, relations, functions, sequences and series",
+      "files": [
+        "series.ppt",
+        "04-Logic4-converted.pptx",
+        "10-Functions.pptx",
+        "Sets2.pptx",
+        "01-Logic1.pptx",
+        "Relations and its types.pptx",
+        "Sequence.ppt",
+        "lecture sets.pptx",
+        "Logic-2.pptx"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "Functional English",
+      "count": 19,
+      "topics": "Listening tracks and activities, grammar, tenses, lesson worksheets and presentation skills",
+      "files": [
+        "enough is enough part 1.docx",
+        "T 1.2.mp3.mpeg",
+        "T 1.1.mp3.mpeg",
+        "In so many words.pdf",
+        "Engough is enough.pdf",
+        "What Makes Us Human Video Comprehension.docx",
+        "Video Activities Part 1.pdf",
+        "T 1.3.mp3.mpeg",
+        "T 1.7.mp3.mpeg",
+        "enough is enough part 2.docx",
+        "T 1.4 The Seven Ages of Man.mp3.mpeg",
+        "T 1.8 Personal Profile.mp3.mpeg",
+        "Activities for T 1.1.docx",
+        "Discussing grammar.pdf",
+        "Talking Tenses Activity.pdf",
+        "T 1.5.mp3.mpeg",
+        "T 1.6.mp3.mpeg",
+        "Video Activities Part 2.pdf",
+        "Lesson 1; What makes us human.pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "Programming Fundamentals",
+      "count": 18,
+      "topics": "C++ introduction, decisions, loops, functions, recursion, arrays, lab and practice tasks; two related computing notes",
+      "files": [
+        "Programming Fundamental Theory Week 1^J 2^J 3.pptx",
+        "Programming Fundamental Theory Week 4.pptx",
+        "Lab 8.pdf",
+        "Programming Fundamentals Week 4 Tasks.pdf",
+        "50 CCP Program PF .pdf",
+        "Lab 4.pdf",
+        "Problem_Solving_Concepts_Detailed.pdf",
+        "Lab 8 50 program practice.pdf",
+        "LAB 10.pdf",
+        "Lab 3.pdf",
+        "Week 8,9, 10Recursion Arrays - Copy.pptx",
+        "Lab 9.pdf",
+        "SoftwareEngineering^0DataBase(1).pdf",
+        "Programming Fundamentals Function Practice task.pdf",
+        "PF Week 5.pptx",
+        "Practice task.pdf",
+        "Operating_System_and_Utility_Programs_Week 5th(1).pdf",
+        "Lab 5.pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "Islamiyat",
+      "count": 1,
+      "topics": "Sharh Arbaeen Nawawi, lecture-note based study",
+      "files": [
+        "Shrha-Arbaen-Nowi(1).pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "Calculus",
+      "count": 1,
+      "topics": "Thomas and Finney, Calculus and Analytical Geometry",
+      "files": [
+        "Calculus and Analytical Geometry by Thomas and Finney(1).pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "AICT Lab",
+      "count": 9,
+      "topics": "MS Word, Scratch, HTML, CSS, Python and lab manual; student reports also mention Excel and PowerPoint",
+      "files": [
+        "AICT_Lab5_Scratch (1).pdf",
+        "AICT_Lab_3.pdf",
+        "Aict_Labl_2.pdf",
+        "HTML Lab 09 - Source Code (1).pdf",
+        "Lab_09_Introduction_to_HTML_Redesigned.pdf",
+        "Lab_10A_CSS_Basic (1).pdf",
+        "Lab_10_Introduction_to_CSS (1) (1).pdf",
+        "Lab_11_Introduction_to_Python_Basics (1).pdf",
+        "Lab_Manual_Text_To_Copy.pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    },
+    {
+      "subject": "AICT Theory",
+      "count": 7,
+      "topics": "Introduction, architecture, memory, operating systems, communication, networks, software engineering and database; one C++ reference",
+      "files": [
+        "Memory_and_Language_Organization Week 4 (1).pdf",
+        "Lecture 1, 2 AICT (1).pptx",
+        "Operating_System_and_Utility_Programs_Week 5th.pdf",
+        "SoftwareEngineering^0DataBase.pdf",
+        "DS Malik C++ Book.pdf",
+        "Computer Networks.pdf",
+        "Computer_Architecture_week 3 (1).pdf"
+      ],
+      "access": "Collected privately; ask the instructor for approved copies. No public download links provided."
+    }
+  ],
+  "resource_policy": "Catalogue and original topic guidance only. The 64 original PDF, PPT/PPTX, DOCX and audio files are not copied into the public app. Not a full-text PDF or audio retrieval index. No Basic Mathematics materials provided."
+}
